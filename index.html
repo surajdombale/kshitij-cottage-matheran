@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kshitij Cottage · Homestay &amp; Family Rooms in Matheran</title>
+  <meta name="description" content="A quiet family homestay in Matheran's green, car-free hills. Cosy rooms with verandahs, a garden sit-out and home-style food. Book directly with the owners on WhatsApp.">
+  <!-- Concept preview: keep noindex until the owners approve the site -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#2C4426">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-parchment: #F8F1E7;
+      --color-sand: #EFE3D1;
+      --color-sahyadri: #2C4426;
+      --color-sahyadri-deep: #1F311B;
+      --color-laterite: #B5482A;
+      --color-laterite-deep: #963A21;
+      --color-teak: #5B3A29;
+      --color-espresso: #2B241E;
+      --font-serif: "Playfair Display", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+    }
+    @layer base {
+      body { @apply bg-parchment text-espresso font-sans antialiased overflow-x-clip; }
+      h1, h2, h3 { @apply font-serif; }
+      :focus-visible { @apply outline-2 outline-offset-2 outline-laterite; }
+      input, select { @apply w-full rounded-xl border border-teak/25 bg-white px-4 py-3 text-base text-espresso; }
+      input:focus, select:focus { @apply outline-none border-sahyadri ring-2 ring-sahyadri/20; }
+      label { @apply block text-sm font-semibold text-teak mb-1.5; }
+    }
+    .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+    .js .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal { opacity: 1; transform: none; transition: none; }
+      html { scroll-behavior: auto; }
+    }
+    /* Mangalore-tile eave: a row of terracotta scallops */
+    .tile-edge { height: 14px; background: radial-gradient(circle at 50% 0, var(--color-laterite) 9px, transparent 9.5px) 0 0 / 22px 14px repeat-x; }
+    .tile-edge.teak { background-image: radial-gradient(circle at 50% 0, var(--color-sahyadri) 9px, transparent 9.5px); }
+    /* Vintage postcard */
+    .postcard { background: #FFFBF4; box-shadow: 0 1px 0 rgba(91,58,41,.08), 0 10px 24px -12px rgba(43,36,30,.25); }
+    .postcard::before { content: ""; position: absolute; inset: 8px; border: 1px dashed color-mix(in srgb, var(--color-teak) 35%, transparent); border-radius: 10px; pointer-events: none; }
+    .stamp { background: repeating-linear-gradient(45deg, transparent 0 3px, color-mix(in srgb, var(--color-laterite) 8%, transparent) 3px 6px); }
+  </style>
+</head>
+<body>
+
+  <!-- Concept preview strip: remove once the owners approve -->
+  <div class="bg-espresso text-parchment/90 text-[12px] sm:text-xs text-center px-4 py-2 leading-snug">
+    Concept preview made for Kshitij Cottage · photos from the cottage's Google listing · not the official website yet
+  </div>
+
+  <!-- Navbar -->
+  <header id="top" class="sticky top-0 z-40 bg-parchment/92 backdrop-blur border-b-2 border-teak/25">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2" aria-label="Main">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <span class="grid place-items-center w-9 h-9 rounded-lg bg-sahyadri text-parchment" aria-hidden="true">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg>
+        </span>
+        <span class="leading-none">
+          <span class="block font-serif font-semibold text-[1.3rem] sm:text-[1.45rem] text-sahyadri">Kshitij Cottage</span>
+          <span class="block text-[10px] tracking-[.22em] uppercase text-teak/80 mt-1">Matheran · Homestay</span>
+        </span>
+      </a>
+      <ul class="hidden lg:flex items-center gap-7 text-[15px] font-medium">
+        <li><a href="#rooms" class="hover:text-laterite">Rooms</a></li>
+        <li><a href="#vibe" class="hover:text-laterite">The Matheran Vibe</a></li>
+        <li><a href="#reviews" class="hover:text-laterite">Reviews</a></li>
+        <li><a href="#location" class="hover:text-laterite">Location</a></li>
+      </ul>
+      <div class="flex items-center gap-1">
+        <a href="#book" class="inline-flex items-center whitespace-nowrap rounded-full bg-laterite text-parchment px-3.5 sm:px-4 py-2 text-[13px] sm:text-sm font-semibold hover:bg-laterite-deep">Book Direct</a>
+        <button id="menuBtn" class="lg:hidden p-2 -mr-2 rounded-lg" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+    <!-- Mobile drawer -->
+    <div id="drawer" class="lg:hidden hidden border-t border-teak/15 bg-parchment">
+      <ul class="px-4 py-3 text-lg font-serif">
+        <li><a href="#rooms" class="block py-3 border-b border-teak/10">Rooms</a></li>
+        <li><a href="#vibe" class="block py-3 border-b border-teak/10">The Matheran Vibe</a></li>
+        <li><a href="#reviews" class="block py-3 border-b border-teak/10">Reviews</a></li>
+        <li><a href="#location" class="block py-3 border-b border-teak/10">Location</a></li>
+        <li><a data-tel href="#" class="block py-3 font-sans text-base font-semibold text-sahyadri">Call <span data-phone></span></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative isolate min-h-[88svh] md:min-h-[82vh] flex items-end">
+      <img src="assets/photos/garden-steps.webp" alt="Kshitij Cottage's garden: blue stone steps, potted plants, a toy tiger and an 'I love Matheran' sign under tall trees"
+           class="absolute inset-0 -z-10 w-full h-full object-cover object-[50%_60%]" fetchpriority="high">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-t from-sahyadri-deep via-sahyadri-deep/55 via-55% to-transparent"></div>
+      <div class="absolute inset-0 -z-10 bg-gradient-to-r from-espresso/35 to-transparent"></div>
+
+      <div class="max-w-6xl mx-auto w-full px-4 sm:px-6 pb-12 pt-28 md:pb-20">
+        <p class="inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-full bg-parchment/15 border border-parchment/30 backdrop-blur px-4 py-1.5 text-[13px] font-medium text-parchment">
+          <span id="ratingBadge" hidden></span>
+          <span>Family homestay</span><span aria-hidden="true" class="max-sm:hidden">•</span><span class="max-sm:hidden">Car-free Matheran</span><span aria-hidden="true">•</span><span>Near Aman Lodge</span>
+        </p>
+        <h1 class="mt-5 max-w-3xl text-[2.5rem] leading-[1.08] sm:text-6xl md:text-[4.2rem] font-semibold text-parchment">
+          Slow down amidst Matheran's <em class="text-[#F0B89F]">red earth</em> &amp; canopy
+        </h1>
+        <p class="mt-5 max-w-2xl text-[17px] sm:text-lg leading-relaxed text-parchment/90">
+          Tucked behind Ganesh Mandir near Aman Lodge. No cars, no noise, no booking-app commissions: reserve your family cottage directly with us on WhatsApp.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="#book" class="inline-flex justify-center items-center gap-2 rounded-full bg-laterite px-7 py-3.5 font-semibold text-parchment shadow-lg shadow-black/20 hover:bg-laterite-deep">
+            Check Room Availability
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a data-tel href="#" class="inline-flex justify-center items-center gap-2 rounded-full border-2 border-parchment/70 px-7 py-3 font-semibold text-parchment hover:bg-parchment hover:text-sahyadri">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+            Call <span data-phone></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct booking strip -->
+    <section class="bg-sahyadri text-parchment" aria-label="Why book direct">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-7 grid sm:grid-cols-3 gap-5 sm:gap-8">
+        <div class="flex items-start gap-3">
+          <span class="grid place-items-center shrink-0 w-10 h-10 rounded-full bg-laterite/90" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20 12 12 20l-8-8V4h8z"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor"/></svg>
+          </span>
+          <p><span class="block font-semibold">Direct rates from the owners</span><span class="text-sm text-parchment/75">The price you agree with us, nothing added on top.</span></p>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="grid place-items-center shrink-0 w-10 h-10 rounded-full bg-laterite/90" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg>
+          </span>
+          <p><span class="block font-semibold">Zero booking-app commission</span><span class="text-sm text-parchment/75">No middleman between you and your hosts.</span></p>
+        </div>
+        <div class="flex items-start gap-3">
+          <span class="grid place-items-center shrink-0 w-10 h-10 rounded-full bg-laterite/90" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><use href="#i-wa"/></svg>
+          </span>
+          <p><span class="block font-semibold">Confirm on WhatsApp</span><span class="text-sm text-parchment/75">Ask, check dates and confirm in one chat.</span></p>
+        </div>
+      </div>
+    </section>
+    <div class="tile-edge teak" aria-hidden="true"></div>
+
+    <!-- Rooms -->
+    <section id="rooms" class="scroll-mt-20 max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <div class="reveal max-w-2xl">
+        <p class="text-sm font-semibold tracking-[.18em] uppercase text-laterite">Rooms &amp; stays</p>
+        <h2 class="mt-2 text-3xl sm:text-[2.6rem] leading-tight font-semibold text-sahyadri">Sunlit rooms that open onto the trees</h2>
+        <p class="mt-4 text-[17px] leading-relaxed text-espresso/80">Tiled floors, big windows and a green-railed verandah outside the door. Tell us your dates and who's coming, and we'll send today's rate on WhatsApp.</p>
+      </div>
+      <div id="roomGrid" class="mt-10 grid md:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- The Matheran vibe -->
+    <section id="vibe" class="scroll-mt-20 bg-sand">
+      <div class="tile-edge" aria-hidden="true"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="max-w-2xl">
+            <p class="text-sm font-semibold tracking-[.18em] uppercase text-laterite">The Matheran vibe</p>
+            <h2 class="mt-2 text-3xl sm:text-[2.6rem] leading-tight font-semibold text-sahyadri">“Feel love with nature”</h2>
+            <p class="mt-4 text-[17px] leading-relaxed text-espresso/80">That's what the sign says on our front steps. Hand-painted flower walls, a garden swing, chai on the verandah, and fairy lights in the trees once the forest goes quiet.</p>
+          </div>
+        </div>
+
+        <!-- Photo mosaic -->
+        <div class="reveal mt-10 grid grid-cols-2 md:grid-cols-4 auto-rows-[150px] sm:auto-rows-[190px] md:auto-rows-[210px] gap-3">
+          <figure class="col-span-2 row-span-2 relative overflow-hidden rounded-2xl">
+            <img src="assets/photos/verandah-mural.webp" alt="Dining verandah with green railings above a hand-painted flower mural reading 'Feel the nature, Kshitij Cottage, Matheran'" class="w-full h-full object-cover" loading="lazy">
+          </figure>
+          <figure class="relative overflow-hidden rounded-2xl">
+            <img src="assets/photos/tea-verandah.webp" alt="Chai in blue-and-white cups on a wooden tray, gingham tablecloth, sunlit trees outside" class="w-full h-full object-cover" loading="lazy">
+          </figure>
+          <figure class="row-span-2 relative overflow-hidden rounded-2xl">
+            <img src="assets/photos/swing-sign-dusk.webp" alt="Garden swing in front of the Kshitij Cottage signboards at dusk" class="w-full h-full object-cover" loading="lazy">
+          </figure>
+          <figure class="relative overflow-hidden rounded-2xl">
+            <img src="assets/photos/welcome-steps.webp" alt="'Welcome to Kshitij Cottage' sign on red laterite-coloured steps with a toy tiger" class="w-full h-full object-cover" loading="lazy">
+          </figure>
+          <figure class="relative overflow-hidden rounded-2xl">
+            <img src="assets/photos/night-mural.webp" alt="The cottage at night, lit windows above the painted flower wall" class="w-full h-full object-cover" loading="lazy">
+          </figure>
+          <figure class="relative overflow-hidden rounded-2xl">
+            <img src="assets/photos/dining-verandah.webp" alt="Warm-lit sit-out with lanterns and gingham tables" class="w-full h-full object-cover" loading="lazy">
+          </figure>
+          <figure class="col-span-2 relative overflow-hidden rounded-2xl">
+            <img src="assets/photos/garden-path-night.webp" alt="Garden path at night with a blue bench, ferns and soft green lights under tall trees" class="w-full h-full object-cover object-[50%_75%]" loading="lazy">
+          </figure>
+        </div>
+
+        <!-- Amenities -->
+        <div class="mt-14 grid lg:grid-cols-2 gap-6">
+          <div class="reveal rounded-3xl bg-parchment border border-teak/15 p-7 sm:p-9">
+            <h3 class="text-2xl font-semibold text-sahyadri">Stay comforts</h3>
+            <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-4" id="comforts"></ul>
+          </div>
+          <div class="reveal rounded-3xl overflow-hidden bg-sahyadri text-parchment grid sm:grid-cols-[1fr_1.1fr]">
+            <img src="assets/photos/toy-train.webp" alt="Matheran's toy train on the red-earth track between tall trees" class="w-full h-56 sm:h-full object-cover" loading="lazy">
+            <div class="p-7 sm:p-8">
+              <h3 class="text-2xl font-semibold">Right near everything</h3>
+              <p class="mt-3 text-parchment/80 leading-relaxed">Matheran is car-free. You walk the red-mud lanes under the trees, and the only engine you'll hear is the toy train.</p>
+              <ul class="mt-5 space-y-3 text-[15px]">
+                <li class="flex gap-3"><span class="mt-2 w-2 h-2 shrink-0 rounded-full bg-[#E08A6C]"></span>Aman Lodge toy-train station, a short walk</li>
+                <li class="flex gap-3"><span class="mt-2 w-2 h-2 shrink-0 rounded-full bg-[#E08A6C]"></span>Ganesh Mandir, right next door</li>
+                <li class="flex gap-3"><span class="mt-2 w-2 h-2 shrink-0 rounded-full bg-[#E08A6C]"></span>Forest trails and viewpoints on foot, horse or hand-rickshaw</li>
+                <li class="flex gap-3"><span class="mt-2 w-2 h-2 shrink-0 rounded-full bg-[#E08A6C]"></span>Zero vehicle traffic, day or night</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews: placeholders until real Google reviews are pasted in word-for-word, with names -->
+    <section id="reviews" class="scroll-mt-20 max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <p class="text-sm font-semibold tracking-[.18em] uppercase text-laterite">Guest postcards</p>
+          <h2 class="mt-2 text-3xl sm:text-[2.6rem] leading-tight font-semibold text-sahyadri">What our guests write home</h2>
+        </div>
+        <a id="reviewsLink" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 font-semibold text-sahyadri underline underline-offset-4">Read our reviews on Google →</a>
+      </div>
+      <div id="reviewGrid" class="mt-10 grid md:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- Location + booking form -->
+    <section id="location" class="scroll-mt-20 bg-sand">
+      <div class="tile-edge" aria-hidden="true"></div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24 grid lg:grid-cols-2 gap-10 lg:gap-14">
+        <div class="reveal">
+          <p class="text-sm font-semibold tracking-[.18em] uppercase text-laterite">Finding us</p>
+          <h2 class="mt-2 text-3xl sm:text-[2.6rem] leading-tight font-semibold text-sahyadri">Behind Ganesh Mandir, Aman Lodge</h2>
+          <p class="mt-4 text-[17px] leading-relaxed text-espresso/80" data-address></p>
+          <div class="mt-6 overflow-hidden rounded-2xl border border-teak/20 bg-parchment aspect-[4/3]">
+            <iframe id="mapFrame" title="Map showing Kshitij Cottage, Matheran" class="w-full h-full" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a id="directionsLink" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full bg-sahyadri px-5 py-3 font-semibold text-parchment hover:bg-sahyadri-deep">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              Get directions
+            </a>
+            <a data-tel href="#" class="inline-flex items-center gap-2 rounded-full border-2 border-sahyadri px-5 py-2.5 font-semibold text-sahyadri hover:bg-sahyadri hover:text-parchment">Call <span data-phone></span></a>
+          </div>
+          <p class="mt-5 text-sm text-espresso/65">Cars stop at Aman Lodge, the last point vehicles can reach. From there it's the toy train, a walk, a horse or a hand-pulled rickshaw.</p>
+        </div>
+
+        <div id="book" class="reveal scroll-mt-24">
+          <form id="bookForm" class="rounded-3xl bg-parchment border border-teak/15 p-6 sm:p-9 shadow-sm" novalidate>
+            <h3 class="text-2xl sm:text-[1.9rem] font-semibold text-sahyadri">Ask for your dates</h3>
+            <p class="mt-2 text-espresso/75">Fill this in and WhatsApp opens with your message ready. Nothing is booked until we reply to confirm.</p>
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+              <div class="sm:col-span-2">
+                <label for="f-name">Your name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" placeholder="e.g. Priya Kulkarni">
+              </div>
+              <div>
+                <label for="f-in">Check-in</label>
+                <input id="f-in" name="checkin" type="date">
+              </div>
+              <div>
+                <label for="f-out">Check-out</label>
+                <input id="f-out" name="checkout" type="date">
+              </div>
+              <div>
+                <label for="f-guests">Guests</label>
+                <select id="f-guests" name="guests"></select>
+              </div>
+              <div>
+                <label for="f-room">Room type</label>
+                <select id="f-room" name="room"></select>
+              </div>
+            </div>
+            <p id="formError" class="hidden mt-4 rounded-xl bg-laterite/10 px-4 py-3 text-sm font-medium text-laterite-deep" role="alert"></p>
+            <button type="submit" class="mt-6 w-full inline-flex justify-center items-center gap-2 rounded-full bg-laterite px-6 py-4 text-base font-semibold text-parchment hover:bg-laterite-deep">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+              Send on WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-sahyadri text-parchment pb-24 sm:pb-10">
+    <div class="tile-edge" aria-hidden="true"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div>
+        <p class="font-serif text-2xl font-semibold">Kshitij Cottage</p>
+        <p class="mt-1 text-sm tracking-[.18em] uppercase text-parchment/60">Homestay &amp; family rooms</p>
+        <p class="mt-4 text-parchment/75 max-w-xs">A quiet Sahyadri retreat along Matheran's red-earth trails.</p>
+      </div>
+      <div>
+        <p class="font-semibold">Address</p>
+        <p class="mt-2 text-parchment/75 leading-relaxed" data-address></p>
+      </div>
+      <div>
+        <p class="font-semibold">Book direct</p>
+        <p class="mt-2"><a data-tel href="#" class="text-parchment/90 underline underline-offset-4">Call <span data-phone></span></a></p>
+        <p class="mt-1"><a data-wa="Hi Kshitij Cottage! I'd like to ask about a stay." href="#" target="_blank" rel="noopener" class="text-parchment/90 underline underline-offset-4">WhatsApp us</a></p>
+      </div>
+    </div>
+    <p class="max-w-6xl mx-auto px-4 sm:px-6 mt-10 pt-6 border-t border-parchment/15 text-xs text-parchment/55">© <span id="year"></span> Kshitij Cottage, Matheran · Concept preview</p>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a data-wa="Hi Kshitij Cottage! I'd like to ask about a stay." href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+     class="fixed z-50 bottom-5 right-5 grid place-items-center w-14 h-14 rounded-full bg-[#1F8F4E] text-white shadow-xl shadow-black/25 hover:scale-105 transition">
+    <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.62.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.43-9.43a9.37 9.37 0 0 1 6.67 2.77 9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.23 9.42-9.44 9.42m8.03-17.45A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.07c0 2 .52 3.95 1.52 5.67L.6 23.65l6.04-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.26 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.33-8.03"/></symbol>
+  </svg>
+
+<script>
+/* ---------- Business details (edit here) ---------- */
+const SITE = {
+  name: 'Kshitij Cottage',
+  phone: '+91 94224 04754',                  // from the brief: confirm with the owners
+  whatsapp: '919422404754',                  // from the brief: confirm it is on WhatsApp
+  address: 'Behind Ganesh Mandir, Aman Lodge, Indira Gandhi Nagar, Matheran, Maharashtra 410102', // from the brief: confirm
+  mapsQuery: 'Kshitij Cottage, Matheran, Maharashtra 410102', // TODO: swap for the exact Google Maps link
+  // TODO: only set this once checked on the Google listing, e.g. { stars: '4.4', count: '340+' }
+  rating: null,
+  // Real Google reviews only, pasted word-for-word with the reviewer's name, e.g.
+  // { name: 'Reviewer name', text: 'exact review text', stars: 5 }
+  reviews: [],
+};
+
+const ROOMS = [
+  {
+    name: 'Deluxe Couple Room', img: 'assets/photos/room-couple.webp',
+    alt: 'Bright room with a day bed, wicker chair and big windows opening to the verandah and trees',
+    text: 'Cosy and airy, with big windows onto the trees. Made for couples escaping Mumbai and Pune for a quiet weekend.',
+    tags: ['Attached bath', 'Hot water', 'Verandah door'],
+  },
+  {
+    name: 'Family Cottage Room', img: 'assets/photos/room-family.webp',
+    alt: 'Spacious room with a double bed, an extra day bed, wood-panelled ceiling and a balcony door',
+    text: 'Room to spread out: a double bed plus an extra bed, comfortable bedding and space for the kids.',
+    tags: ['Attached bath', 'Hot water', 'Extra bed'],
+  },
+  {
+    name: 'Group / Weekend Package', img: 'assets/photos/dining-verandah.webp',
+    alt: 'Warm-lit sit-out with lanterns and gingham tables',
+    text: 'Coming as a big family or a group of friends? Tell us how many, and we\'ll work out rooms and meals together.',
+    tags: ['Several rooms', 'Garden sit-out', 'Meals on request'],
+  },
+];
+
+const COMFORTS = [
+  ['Shaded garden sit-out', 'Swing, benches and chai under the trees'],
+  ['Home-style food', 'Simple Maharashtrian meals on request'],
+  ['Arrival help', 'Call us and we guide you in from Aman Lodge'],
+  ['Hot water', 'In the attached bathrooms'],
+  ['Family-safe', 'A quiet, family-run place'],
+  ['Verandah views', 'Rooms open onto the green'],
+];
+
+/* ---------- Helpers ---------- */
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+const waLink = text => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
+const waIcon = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>';
+const check = '<svg class="w-4 h-4 text-laterite" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
+
+document.querySelectorAll('[data-wa]').forEach(a => a.href = waLink(a.dataset.wa));
+document.querySelectorAll('[data-tel]').forEach(a => a.href = 'tel:' + SITE.phone.replace(/\s/g, ''));
+document.querySelectorAll('[data-phone]').forEach(s => s.textContent = SITE.phone);
+document.querySelectorAll('[data-address]').forEach(s => s.textContent = SITE.address);
+const mapsSearch = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(SITE.mapsQuery);
+$('#directionsLink').href = mapsSearch;
+$('#reviewsLink').href = mapsSearch;
+$('#mapFrame').src = 'https://www.google.com/maps?q=' + encodeURIComponent(SITE.mapsQuery) + '&output=embed';
+$('#year').textContent = new Date().getFullYear();
+
+if (SITE.rating) {
+  const b = $('#ratingBadge');
+  b.textContent = `${SITE.rating.stars}★ Rated (${SITE.rating.count} Google reviews) •`;
+  b.hidden = false;
+}
+
+/* ---------- Mobile drawer ---------- */
+const menuBtn = $('#menuBtn'), drawer = $('#drawer');
+const setDrawer = open => { drawer.classList.toggle('hidden', !open); menuBtn.setAttribute('aria-expanded', open); menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu'); };
+menuBtn.addEventListener('click', () => setDrawer(drawer.classList.contains('hidden')));
+drawer.addEventListener('click', e => { if (e.target.closest('a')) setDrawer(false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') setDrawer(false); });
+
+/* ---------- Rooms ---------- */
+$('#roomGrid').innerHTML = ROOMS.map(r => `
+  <article class="reveal flex flex-col rounded-3xl overflow-hidden bg-white border border-teak/15 shadow-sm">
+    <img src="${r.img}" alt="${esc(r.alt)}" class="w-full aspect-[4/3] object-cover" loading="lazy">
+    <div class="flex flex-col flex-1 p-6">
+      <h3 class="text-[1.45rem] font-semibold text-sahyadri">${esc(r.name)}</h3>
+      <p class="mt-2 text-espresso/75 leading-relaxed">${esc(r.text)}</p>
+      <ul class="mt-4 mb-6 flex flex-wrap gap-2">
+        ${r.tags.map(t => `<li class="inline-flex items-center gap-1.5 rounded-full bg-sand px-3 py-1 text-[13px] font-medium text-teak">${check}${esc(t)}</li>`).join('')}
+      </ul>
+      <a href="${waLink(`Hi ${SITE.name}! What is the rate for the ${r.name}? My dates: `)}" target="_blank" rel="noopener"
+         class="mt-auto inline-flex justify-center items-center gap-2 rounded-full border-2 border-laterite px-5 py-3 font-semibold text-laterite hover:bg-laterite hover:text-parchment">
+        ${waIcon} Check Rate on WhatsApp
+      </a>
+    </div>
+  </article>`).join('');
+
+/* ---------- Comforts ---------- */
+$('#comforts').innerHTML = COMFORTS.map(([t, d]) => `
+  <li class="flex gap-3">
+    <span class="grid place-items-center shrink-0 w-8 h-8 rounded-full bg-sahyadri/10">${check}</span>
+    <span><span class="block font-semibold text-espresso">${esc(t)}</span><span class="text-sm text-espresso/65">${esc(d)}</span></span>
+  </li>`).join('');
+
+/* ---------- Reviews (postcards) ---------- */
+const stars = n => '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n);
+const tilt = ['md:-rotate-1', 'md:rotate-[.6deg]', 'md:-rotate-[.4deg]'];
+$('#reviewGrid').innerHTML = SITE.reviews.length
+  ? SITE.reviews.map((r, i) => `
+      <figure class="reveal postcard relative rounded-2xl p-7 ${tilt[i % 3]}">
+        <div class="stamp absolute top-5 right-5 w-12 h-14 rounded border border-laterite/40 grid place-items-center text-laterite" aria-hidden="true">
+          <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>
+        </div>
+        <div class="text-laterite text-lg" aria-label="${r.stars} out of 5 stars">${stars(r.stars)}</div>
+        <blockquote class="mt-4 pr-14 font-serif italic text-lg leading-snug text-espresso">“${esc(r.text)}”</blockquote>
+        <figcaption class="mt-5 pt-4 border-t border-dashed border-teak/30 text-sm font-semibold text-teak">${esc(r.name)} · Google review</figcaption>
+      </figure>`).join('')
+  : [0, 1, 2].map(i => `
+      <figure class="reveal postcard relative rounded-2xl p-7 ${tilt[i]}">
+        <div class="stamp absolute top-5 right-5 w-12 h-14 rounded border border-dashed border-teak/35" aria-hidden="true"></div>
+        <div class="text-teak/35 text-lg tracking-wide" aria-hidden="true">☆☆☆☆☆</div>
+        <p class="mt-4 pr-14 font-serif italic text-lg leading-snug text-espresso/55">A real Google review goes here, word for word.</p>
+        <p class="mt-5 pt-4 border-t border-dashed border-teak/30 text-sm text-espresso/55">Added with the guest's name once the owners approve the site.</p>
+      </figure>`).join('');
+
+/* ---------- Booking form -> WhatsApp ---------- */
+const form = $('#bookForm'), err = $('#formError');
+const guestSel = $('#f-guests'), roomSel = $('#f-room');
+guestSel.innerHTML = Array.from({ length: 10 }, (_, i) => `<option>${i + 1}</option>`).join('') + '<option>More than 10</option>';
+guestSel.value = '2';
+roomSel.innerHTML = ROOMS.map(r => `<option>${esc(r.name)}</option>`).join('') + '<option>Not sure yet</option>';
+
+const iso = d => { const x = new Date(d); x.setMinutes(x.getMinutes() - x.getTimezoneOffset()); return x.toISOString().slice(0, 10); };
+const inEl = $('#f-in'), outEl = $('#f-out');
+inEl.min = iso(new Date());
+outEl.min = inEl.min;
+inEl.addEventListener('change', () => {
+  if (!inEl.value) return;
+  const next = new Date(inEl.value + 'T00:00'); next.setDate(next.getDate() + 1);
+  outEl.min = iso(next);
+  if (!outEl.value || outEl.value <= inEl.value) outEl.value = iso(next);
+});
+
+const nice = v => new Date(v + 'T00:00').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' });
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const d = Object.fromEntries(new FormData(form));
+  const missing = [!d.name.trim() && 'your name', !d.checkin && 'a check-in date', !d.checkout && 'a check-out date'].filter(Boolean);
+  let msg = missing.length ? 'Please add ' + missing.join(', ').replace(/, ([^,]*)$/, ' and $1') + '.' : '';
+  if (!msg && d.checkout <= d.checkin) msg = 'Check-out needs to be after check-in.';
+  if (msg) { err.textContent = msg; err.classList.remove('hidden'); return; }
+  err.classList.add('hidden');
+  const nights = Math.round((new Date(d.checkout) - new Date(d.checkin)) / 864e5);
+  const text = [
+    `Hi ${SITE.name}! I'd like to check availability.`,
+    `Name: ${d.name.trim()}`,
+    `Check-in: ${nice(d.checkin)}`,
+    `Check-out: ${nice(d.checkout)} (${nights} night${nights > 1 ? 's' : ''})`,
+    `Guests: ${d.guests}`,
+    `Room: ${d.room}`,
+  ].join('\n');
+  window.open(waLink(text), '_blank', 'noopener');
+});
+
+/* ---------- Fade-in on scroll ---------- */
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
